@@ -581,7 +581,7 @@ class PDQHasher {
     } else if ($mime === 'image/gif') {
       $orig_image = imagecreatefromgif($filename);
     } else {
-      throw new Exception('PDQHasher: could not handle filetype of '.$filename);
+      return false;
     }
 
     // The pure-PHP hasher is *really* slow in pure PHP for megapixel images.
